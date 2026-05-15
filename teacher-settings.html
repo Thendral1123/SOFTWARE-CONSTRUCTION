@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Teacher Settings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Teacher Settings</h1>
+        <div id="teacher-profile">
+            <h2>Profile Information</h2>
+            <p id="teacher-email-display"></p>
+            <p id="teacher-quizzes-count"></p>
+            <p id="teacher-students-count"></p>
+        </div>
+        <div id="teacher-settings">
+            <h2>Settings</h2>
+            <label>
+                <input type="checkbox" id="enable-notifications"> Enable Notifications
+            </label>
+            <button onclick="saveTeacherSettingsForm()">Save Settings</button>
+        </div>
+        <button class="secondary" onclick="location.href='teacher-dashboard.html'">Back to Dashboard</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

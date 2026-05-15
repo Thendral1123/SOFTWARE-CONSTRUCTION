@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attend Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container quiz-container">
+        <h1>Attend Quiz</h1>
+
+        <div id="quiz-selection">
+            <p>Select a quiz to begin your session.</p>
+            <select id="quiz-select"></select>
+            <button onclick="startQuiz()">Start Quiz</button>
+        </div>
+
+        <div id="quiz-form"></div>
+
+        <div id="result-container" class="result-card" style="display:none;"></div>
+
+        <button class="secondary" onclick="location.href='student-dashboard.html'">Back to Dashboard</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
